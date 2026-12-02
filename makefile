@@ -13,5 +13,5 @@ all:
 	  -Wl,-z,stack-size=1048576 \
 	  -I ./system/ \
 	  -I ./logic/ \
-	  -o ../public/main.wasm \
+	  -o ../public/invaders.wasm \
 	  main.c system/system*.c logic/game*.c
